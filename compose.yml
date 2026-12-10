@@ -1,7 +1,7 @@
 services:
   code-server:
     container_name: code-server
-    image: ghcr.io/allen5218/agent-codeserver:latest@sha256:cf906221be9494f2a1e168b35f040a3d76f2a409c5004351cf1bb4852e7df6d8
+    image: ghcr.io/allen5218/agent-codeserver:latest@sha256:75fabde9aa063b184fa4716e0b1a5a579441c5ac3c7cd92d4bdd31ae2e2ba5d4
     environment:
       - PASSWORD=${CODE_PASSWORD}
       - XDG_DATA_HOME=/home/coder/.config
